@@ -1,0 +1,38 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.nav-colorfondo{
+
+    background-color:rgb(167, 158, 158)
+    
+
+}
+
+h1{
+    text-align: center;
+}
+
+.contenedor-padre{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.medid-img{
+    height: 120vh;
+    object-fit: cover;
+}
+
+.imagen-principal{
+    display: flex;
+    max-width: 100%;
+    height: auto;
+
+}
+
+@media (min-width:600px){
+
+
+}
+
